@@ -106,14 +106,47 @@
 
 ### COPYING THE LOCATION AND DATABASE
 
-- `adb pull /data/user/0/com.example.sampleapp/databases/UserManager.db .`
+- `adb pull /data/user/0/com.android.email/databases/EmailProvider.db .`
+
+> ![image](https://github.com/NANDITHA90/IP-LAB1/assets/85455463/ec361b34-83f4-4ee4-a612-a833d77bc80a)
+>
+> ![image](https://github.com/NANDITHA90/IP-LAB1/assets/85455463/4e83b2ed-c657-43f6-a48a-0fec75f10d0c)
+>
+> ![image](https://github.com/NANDITHA90/IP-LAB1/assets/85455463/3dbb2ed5-69ab-4ec5-9258-00aa1f1569d3)
+
+![image](https://github.com/NANDITHA90/IP-LAB1/assets/85455463/ee9d1581-5e33-40b2-962d-6bf69a7d0eb9)
 
 > Copies the Data from the Database Location and Pastes it in the current working Directory (.)
 
+![image](https://github.com/NANDITHA90/IP-LAB1/assets/85455463/1026ac80-75a8-4e0c-8039-f5fe43e6489a)
 
+> NOW WE CAN SEE THAT THE DATABASE IS COPIED TO DEVICE 
 
+### SQL DATABASE
 
+- Command : 
 
+   - `sqlite3 "D:\Android Studio\bin\EmailProvider.db"`
+
+![image](https://github.com/NANDITHA90/IP-LAB1/assets/85455463/304274d0-56f8-4532-ae52-92b62bb64f75)
+
+- Command : 
+
+   - `.tables`
+
+![image](https://github.com/NANDITHA90/IP-LAB1/assets/85455463/0fd96363-145c-49bb-b183-7d77419e8d5a)
+
+> Displays all Available Tables
+
+- Command : 
+
+   - `SELECT * FROM Account;`
+
+![image](https://github.com/NANDITHA90/IP-LAB1/assets/85455463/a5fb94ea-7e34-4253-9fb1-5022ddd4e204)
+
+> Table Data
+
+> ![image](https://github.com/NANDITHA90/IP-LAB1/assets/85455463/548658ba-be2a-4778-8b0d-ca1d089825b3)
 
 
 
