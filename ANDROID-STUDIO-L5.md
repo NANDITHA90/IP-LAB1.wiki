@@ -1,5 +1,7 @@
 # APK TOOL
 
+--- Reverse Engineering Tool
+
 ## INSTALLATION
 
 ### INSTALL
@@ -107,25 +109,56 @@
 
 # JADX TOOL
 
+--- `.dex` to `Java` Decompiler
+
+--- Reverse Engineering Tool
+
+--- Got Java File from `.apk` file 
+
+> - Examples of Reverse Engineering Tools : 
+>
+>   - JADX TOOL
+>  
+>   - APK TOOL
+>
+>   - SEMGREP TOOL
+
 ## INSTALLATION
 
 ### INSTALL
 
-![image](https://github.com/NANDITHA90/IP-LAB1/assets/85455463/9d214efa-3f76-4fc3-9263-793a0ffbcaa3)
+![image](https://github.com/NANDITHA90/IP-LAB1/assets/85455463/88a539a8-3cf8-424f-904b-4d333a735b99)
 
-![image](https://github.com/NANDITHA90/IP-LAB1/assets/85455463/6b3c86e1-2b28-4b3c-a268-29f9934b70cb)
-
-![image](https://github.com/NANDITHA90/IP-LAB1/assets/85455463/90815a29-10c8-4d2c-89b5-fcc6948a52ca)
-
-![image](https://github.com/NANDITHA90/IP-LAB1/assets/85455463/2531bf22-42cb-4315-b39f-0b4c5cd73387)
+> ![image](https://github.com/NANDITHA90/IP-LAB1/assets/85455463/9d214efa-3f76-4fc3-9263-793a0ffbcaa3)
+>
+> ![image](https://github.com/NANDITHA90/IP-LAB1/assets/85455463/6b3c86e1-2b28-4b3c-a268-29f9934b70cb)
+>
+> ![image](https://github.com/NANDITHA90/IP-LAB1/assets/85455463/90815a29-10c8-4d2c-89b5-fcc6948a52ca)
+>
+> ![image](https://github.com/NANDITHA90/IP-LAB1/assets/85455463/2531bf22-42cb-4315-b39f-0b4c5cd73387)
 
 ### LAUNCH
 
 - Command : 
 
-  - `./gradlew.bat`
+  - `./jadx-gui`
 
-![image](https://github.com/NANDITHA90/IP-LAB1/assets/85455463/ca04f674-4604-406d-aacc-b81d39f053f1)
+![image](https://github.com/NANDITHA90/IP-LAB1/assets/85455463/560fa555-d4ad-402e-a3de-eb27e9a28584)
+
+![image](https://github.com/NANDITHA90/IP-LAB1/assets/85455463/7da40334-b3ac-44f2-a7da-401cb75ea336)
+
+### START
+
+![image](https://github.com/NANDITHA90/IP-LAB1/assets/85455463/df9d19a9-8445-4809-bb10-bb9b826adcad)
+
+> SEARCH FOR `APP-DEBUG.APK`
+
+![image](https://github.com/NANDITHA90/IP-LAB1/assets/85455463/dde68054-6bf6-4c50-aff3-89b1c5fa61a3)
+
+![image](https://github.com/NANDITHA90/IP-LAB1/assets/85455463/34bec1cd-484d-4d12-8820-b3363ba701fb)
+
+
+***
 
 
 
