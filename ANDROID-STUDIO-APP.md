@@ -292,6 +292,9 @@ public class MainActivity extends AppCompatActivity {
 
 # APP FOR REQUESTING MULTIPLE PERMISSIONS
 
+![image](https://github.com/NANDITHA90/IP-LAB1/assets/85455463/a85428a3-cc30-4eae-aff8-f55b8d4b088c)
+> DEFAULT
+
 ![image](https://github.com/NANDITHA90/IP-LAB1/assets/85455463/3922b8a6-8b6f-49bf-801b-5d4459b5c240)
 
 ![image](https://github.com/NANDITHA90/IP-LAB1/assets/85455463/5e802468-fdd3-4edc-aca6-de0428df84c7)
@@ -303,10 +306,21 @@ public class MainActivity extends AppCompatActivity {
 ![image](https://github.com/NANDITHA90/IP-LAB1/assets/85455463/a3e0534e-3ac5-435b-a111-f9db155ffc55)
 > WHEN THE REQUEST BUTTON IS CLICKED, IT ASKS THE USER FOR ACCESSING IT
 
-![image](https://github.com/NANDITHA90/IP-LAB1/assets/85455463/33afedaa-829b-4bd7-a4ad-804f9bd6da7a)
+![image](https://github.com/NANDITHA90/IP-LAB1/assets/85455463/6b09af89-0ad6-4c60-b5bd-a61b3eb901a2)
+
+![image](https://github.com/NANDITHA90/IP-LAB1/assets/85455463/d417a1ee-777d-4772-b0e5-b34b4ef3b473)
+
+![image](https://github.com/NANDITHA90/IP-LAB1/assets/85455463/9764334f-e1b7-47b1-bcb1-2dffb625ebc0)
+
+![image](https://github.com/NANDITHA90/IP-LAB1/assets/85455463/4467e842-81af-4dca-8fd1-8a5ab752fb14)
+
+![image](https://github.com/NANDITHA90/IP-LAB1/assets/85455463/e2ba90cd-d2d5-4dce-8c62-aa780fc9efd9)
+
+![image](https://github.com/NANDITHA90/IP-LAB1/assets/85455463/10e270e5-109c-40d0-b38f-29f455d94a3f)
 
 > LISTS THE PERMISSIONS GRANTED
-
+>
+> ALSO MENTIONES THE ONES THAT ARE DENIED
 
 ***
 
